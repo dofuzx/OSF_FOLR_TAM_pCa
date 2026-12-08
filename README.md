@@ -30,7 +30,7 @@ install.packages(c("meta", "boot", "metafor"))
 From the repository root, in a single R session:
 ```r
 source("01R_scripts/00_setup.R")                     # source first, in the same session
-source("01R_scripts/L1__meta_analysis_adjusted_HR.R") # note the double underscore
+source("01R_scripts/L1_meta_analysis_adjusted_HR.R") # note the double underscore
 source("01R_scripts/L2_L3_pooled_effects.R")
 source("01R_scripts/L4_direction_sign_test.R")
 source("01R_scripts/Effect_modification.R")
